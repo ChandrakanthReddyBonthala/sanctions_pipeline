@@ -123,8 +123,8 @@ sanctions_output/
 
 ## Disclaimer
 
-For educational and research use. Sanctions data here is not legal or compliance advice. Always verify against the official source, and respect each publisher's terms of use.
+For educational and research use. Sanctions data here is not full covered.sure it will be covered soon.
 
 ## Author
 
-**Chandrakanth Reddy Bonthala**, data analyst based in Hyderabad, India. [GitHub](https://github.com/ChandrakanthReddyBonthala)
+**Chandrakanth Reddy Bonthala**,  based in Hyderabad, India. [GitHub](https://github.com/ChandrakanthReddyBonthala)
