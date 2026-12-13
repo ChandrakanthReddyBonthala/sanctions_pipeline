@@ -36,34 +36,6 @@ sources.xlsx ──► download (cache, rate limit) ──► sniff + unpack
                mapping.json ──► MySQL (sanctions_records, sanctions_metadata)
 ```
 
-## Repository structure
-
-```
-sanctions-pipeline/
-├── sanctions_pipeline.py     # main script
-├── requirements.txt
-├── schema.sql                # MySQL tables
-├── mapping.example.json      # source CSV columns -> DB columns
-├── .env.example              # DB credentials template
-├── .gitignore
-└── README.md
-```
-
-## Setup
-
-```bash
-git clone https://github.com/ChandrakanthReddyBonthala/sanctions-pipeline.git
-cd sanctions-pipeline
-python -m venv .venv
-.venv\Scripts\activate            # Windows
-pip install -r requirements.txt
-```
-
-1. **Database:** run `schema.sql` in MySQL. Add a column for every key you use in your mapping.
-2. **Credentials:** copy `.env.example` to `.env` and fill in your MySQL details.
-3. **Mapping:** copy `mapping.example.json` to `mapping.json` and adjust it to your real column names.
-4. **Source list:** create an Excel file with one row per feed.
-
 ### Source list columns
 
 | Column | Required | Notes |
@@ -99,17 +71,6 @@ or paste it into a single Jupyter cell.
 | `TRANSLATE_TO_EN` | Translate non-English feeds | `True` |
 | `SYNC_TO_MYSQL` | Load results into MySQL after the run | `True` |
 
-## Output
-
-```
-sanctions_output/
-├── latest/
-│   ├── countries/<country>/row<N>_*.csv        # cleaned data
-│   ├── countries/<country>/__metadata_row<N>.csv
-│   ├── summary.csv / summary.json              # status per source
-│   └── run.log
-└── translation_cache.json
-```
 
 ## Tech stack
 
