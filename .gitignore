@@ -1,0 +1,19 @@
+# secrets
+.env
+mapping.json
+
+# outputs and caches
+sanctions_output*/
+translation_cache.json
+*.log
+_staging/
+_old_latest_*/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+
+# office temp files
+~$*.xlsx
