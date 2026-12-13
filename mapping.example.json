@@ -1,0 +1,25 @@
+{
+  "USA_SDN": {
+    "country": "USA",
+    "pattern": "USA/row2_*.csv",
+    "columns": {
+      "name": ["firstName", "lastName"],
+      "entity_type": "sdnType",
+      "program": "programList_program",
+      "aliases": "akaList_aka_lastName",
+      "nationality": "nationalityList_nationality_country",
+      "date_of_birth": "dateOfBirthList_dateOfBirthItem_dateOfBirth",
+      "reference_id": "@uid"
+    }
+  },
+  "UN_CONSOLIDATED": {
+    "country": "UN",
+    "pattern": "UN/row3_*.csv",
+    "columns": {
+      "name": ["FIRST_NAME", "SECOND_NAME", "THIRD_NAME"],
+      "entity_type": "_record_type",
+      "program": "UN_LIST_TYPE",
+      "reference_id": "REFERENCE_NUMBER"
+    }
+  }
+}
