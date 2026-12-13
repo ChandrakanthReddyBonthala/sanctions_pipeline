@@ -1,0 +1,13 @@
+openpyxl
+pandas
+requests
+urllib3
+lxml
+pdfplumber
+charset-normalizer
+deep-translator
+SQLAlchemy
+PyMySQL
+python-dotenv
+# optional (OCR for scanned PDFs)
+# pytesseract
